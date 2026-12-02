@@ -62,6 +62,15 @@ This project measured the accuracy and effort needed to perform supervised class
 
 
 ## Results:
+### Performance Comparison:
+| Metric | Sentinel-2 | Satellite Embeddings | Change |
+|---|---:|---:|---:|
+| Overall accuracy | 82.9% | **91.7%** | +8.8 pp |
+| Lines of code | 72 | **50** | -30.6% |
+| Workflow steps | 11 | **8** | -27.3% |
+| Export computation (EECU-s) | 40,449.83 | **4,656.06** | -88.5% |
+
+
 ### For Sentinel-2 Dataset:
 #### Accuracy:
 - Confusion Matrix:
@@ -79,7 +88,6 @@ This project measured the accuracy and effort needed to perform supervised class
 #### Effort:
 - Human Effort (Lines of code and task steps): 72 lines of code, 11 steps
 - Computational effort (average batch compute usage in EECU-seconds during export): 40449.826175
-
 
 ### For Satellite Embeddings Dataset:
 #### Accuracy:
