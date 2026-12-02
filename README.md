@@ -113,6 +113,7 @@ This project measured the accuracy and effort needed to perform supervised class
 - It could be seen that AI Satellite Embeddings yielded higher overall accuracy (OA 0.917 vs. 0.829) and higher reliability (higher UA for all classes), while also reducing both human effort (fewer lines of code and steps) and computational effort (an order of magnitude lower EECU-seconds). 
 - These findings mean that AI-integrated datasets can help streamline workflows of land cover classification projects by reducing data-preprocessing requirements. However, traditional datasets and workflows remain valuable when data interpretability is needed. Indices, such as NDVI, NDBI, and MNDWI used above, have clear physics and provide physical explanations that pure embedding-based approaches can’t fully replace yet.
 - It is important to run this analysis (or a more rigorous version of it) over multiple regions with different land compositions and sizes before drawing broader conclusions about the general applicability of these findings.
+- It is also important to note that the EECU-seconds comparison only accounts for downstream computational effort and excludes the upstream processing required to generate the input datasets, particularly the generation of satellite embeddings.
 
 
 
